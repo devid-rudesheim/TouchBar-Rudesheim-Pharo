@@ -17,7 +17,7 @@ Bar. The Objective-C side is reached through
 ```smalltalk
 Metacello new
 	baseline: 'RudesheimTouchBar';
-	repository: 'github://devid-rudesheim/TouchBar-Rudesheim-Pharo:develop';
+	repository: 'github://devid-rudesheim/TouchBar-Rudesheim-Pharo:main';
 	load
 ```
 
@@ -114,6 +114,6 @@ platforms other than macOS.
 ```smalltalk
 Metacello new
 	baseline: 'RudesheimTouchBar';
-	repository: 'github://devid-rudesheim/TouchBar-Rudesheim-Pharo:develop';
+	repository: 'github://devid-rudesheim/TouchBar-Rudesheim-Pharo:main';
 	load: #('tests')
 ```
