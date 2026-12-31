@@ -98,7 +98,7 @@ Rudesheim TouchBar                   TouchBarRudesheim
 
 The baseline loads these repositories:
 
-- `RudesheimObjectiveC`: `github://devid-rudesheim/Objective-C-Rudesheim-Pharo:develop`
+- `RudesheimObjectiveC`: `github://devid-rudesheim/Objective-C-Rudesheim-Pharo:main`
 
 ## Groups
 

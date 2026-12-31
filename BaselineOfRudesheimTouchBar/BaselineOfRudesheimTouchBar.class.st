@@ -18,7 +18,7 @@ BaselineOfRudesheimTouchBar >> baseline: spec [
 				with:
 				[
 					spec
-						repository:	'github://devid-rudesheim/Objective-C-Rudesheim-Pharo:develop'.
+						repository:	'github://devid-rudesheim/Objective-C-Rudesheim-Pharo:main'.
 				];
 				package:	'Rudesheim-TouchBar-Private'
 				with:
