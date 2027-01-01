@@ -3,7 +3,7 @@ Signalled when the Objective-C class that receives the Touch Bar actions cannot 
 "
 Class {
 	#name : 'TargetClassErrorTouchBarRudesheim',
-	#superclass : 'ErrorTouchBarRudesheim',
+	#superclass : 'AbstractErrorTouchBarRudesheim',
 	#category : 'Rudesheim-TouchBar-Private-Error',
 	#package : 'Rudesheim-TouchBar-Private',
 	#tag : 'Error'

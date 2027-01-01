@@ -19,6 +19,16 @@ ContainerWidgetTouchBarRudesheim >> add: aWidgetWidgetTouchBarRudesheim [
 ]
 
 { #category : 'building' }
+ContainerWidgetTouchBarRudesheim >> addViewsTo: aStackViewObjectObjectiveCRudesheim [
+	self children
+		do:
+		[ :each |
+			each
+				addViewsTo:	aStackViewObjectObjectiveCRudesheim.
+		].
+]
+
+{ #category : 'building' }
 ContainerWidgetTouchBarRudesheim >> asTouchBar [
 	|
 		touchBar
@@ -78,16 +88,6 @@ ContainerWidgetTouchBarRudesheim >> children [
 { #category : 'defaults' }
 ContainerWidgetTouchBarRudesheim >> defaultChildren [
 	^ OrderedCollection new.
-]
-
-{ #category : 'building' }
-ContainerWidgetTouchBarRudesheim >> addViewsTo: aStackViewObjectObjectiveCRudesheim [
-	self children
-		do:
-		[ :each |
-			each
-				addViewsTo:	aStackViewObjectObjectiveCRudesheim.
-		].
 ]
 
 { #category : 'testing' }

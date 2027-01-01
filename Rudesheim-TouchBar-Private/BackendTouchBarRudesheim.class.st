@@ -14,7 +14,7 @@ BackendTouchBarRudesheim class >> backendName [
 	^ #TouchBar.
 ]
 
-{ #category : 'accessing' }
+{ #category : 'private' }
 BackendTouchBarRudesheim >> adapterBindingsClass [
 	^ Rudesheim TouchBar AdapterBindings.
 ]

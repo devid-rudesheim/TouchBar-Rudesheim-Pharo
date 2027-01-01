@@ -3,7 +3,7 @@ Signalled when a popover is inside a scrollable layout. A popover opens from an 
 "
 Class {
 	#name : 'ScrolledPopoverErrorTouchBarRudesheim',
-	#superclass : 'ErrorTouchBarRudesheim',
+	#superclass : 'AbstractErrorTouchBarRudesheim',
 	#category : 'Rudesheim-TouchBar-Private-Error',
 	#package : 'Rudesheim-TouchBar-Private',
 	#tag : 'Error'

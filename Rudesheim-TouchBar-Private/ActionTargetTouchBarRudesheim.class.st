@@ -28,7 +28,7 @@ ActionTargetTouchBarRudesheim class >> defaultUniqueInstance [
 	^ self new.
 ]
 
-{ #category : 'initialization' }
+{ #category : 'class initialization' }
 ActionTargetTouchBarRudesheim class >> initialize [
 	SessionManager default
 		registerSystemClassNamed:	self name.
@@ -186,7 +186,7 @@ ActionTargetTouchBarRudesheim >> registerObjectiveCClass [
 	classAddress isNull
 		ifTrue:
 		[
-			^ Rudesheim TouchBar TargetClassError signal.
+			^ Rudesheim TouchBar Error TargetClass signal.
 		].
 
 	library

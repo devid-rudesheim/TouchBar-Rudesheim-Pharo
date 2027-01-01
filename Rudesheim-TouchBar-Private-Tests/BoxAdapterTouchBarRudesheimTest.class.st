@@ -1,8 +1,9 @@
 Class {
 	#name : 'BoxAdapterTouchBarRudesheimTest',
 	#superclass : 'TestCase',
-	#category : 'Rudesheim-TouchBar-Private-Tests',
-	#package : 'Rudesheim-TouchBar-Private-Tests'
+	#category : 'Rudesheim-TouchBar-Private-Tests-Adapter',
+	#package : 'Rudesheim-TouchBar-Private-Tests',
+	#tag : 'Adapter'
 }
 
 { #category : 'tests' }
@@ -43,7 +44,7 @@ BoxAdapterTouchBarRudesheimTest >> testVerticalLayoutIsRejected [
 			adapter
 				layout:	SpBoxLayout newTopToBottom.
 		]
-		raise:	Rudesheim TouchBar UnsupportedLayoutError.
+		raise:	Rudesheim TouchBar Error UnsupportedLayout.
 
 	self
 		assert:	adapter layout

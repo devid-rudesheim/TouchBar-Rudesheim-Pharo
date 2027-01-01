@@ -25,6 +25,12 @@ ScrollableAdapterTouchBarRudesheim class >> maximumWidth [
 	^ 620.0.
 ]
 
+{ #category : 'accessing' }
+ScrollableAdapterTouchBarRudesheim >> adapter [
+	"Spec2 asks every adapter for its adapter and accepts nil from a layout."
+	^ nil.
+]
+
 { #category : 'layout' }
 ScrollableAdapterTouchBarRudesheim >> add: aPresenterOrAdapterObject
 constraints: aConstraintsObject [
@@ -43,13 +49,7 @@ constraints: aConstraintsObject [
 	^ child.
 ]
 
-{ #category : 'accessing' }
-ScrollableAdapterTouchBarRudesheim >> adapter [
-	"Spec2 asks every adapter for its adapter and accepts nil from a layout."
-	^ nil.
-]
-
-{ #category : 'building' }
+{ #category : 'factory' }
 ScrollableAdapterTouchBarRudesheim >> buildWidget [
 	|
 		identifier
@@ -152,7 +152,7 @@ ScrollableAdapterTouchBarRudesheim >> layout [
 	^ layout.
 ]
 
-{ #category : 'layout' }
+{ #category : 'protocol' }
 ScrollableAdapterTouchBarRudesheim >> layout: aLayoutSpScrollableLayout [
 	layout := aLayoutSpScrollableLayout.
 ]

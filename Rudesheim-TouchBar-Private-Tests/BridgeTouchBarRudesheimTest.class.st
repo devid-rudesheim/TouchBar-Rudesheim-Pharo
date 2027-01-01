@@ -1,8 +1,9 @@
 Class {
 	#name : 'BridgeTouchBarRudesheimTest',
 	#superclass : 'TestCase',
-	#category : 'Rudesheim-TouchBar-Private-Tests',
-	#package : 'Rudesheim-TouchBar-Private-Tests'
+	#category : 'Rudesheim-TouchBar-Private-Tests-Bridge',
+	#package : 'Rudesheim-TouchBar-Private-Tests',
+	#tag : 'Bridge'
 }
 
 { #category : 'tests' }

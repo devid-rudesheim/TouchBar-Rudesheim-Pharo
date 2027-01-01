@@ -1,11 +1,12 @@
 "
-Base of the tests that need the Objective-C runtime of macOS. They are skipped on other platforms.
+Base of the tests that need the Objective-C runtime of macOS.
 "
 Class {
 	#name : 'MacTestTouchBarRudesheimTest',
 	#superclass : 'TestCase',
-	#category : 'Rudesheim-TouchBar-Private-Tests',
-	#package : 'Rudesheim-TouchBar-Private-Tests'
+	#category : 'Rudesheim-TouchBar-Private-Tests-Support',
+	#package : 'Rudesheim-TouchBar-Private-Tests',
+	#tag : 'Support'
 }
 
 { #category : 'testing' }
@@ -26,15 +27,4 @@ MacTestTouchBarRudesheimTest >> newDemoPresenter [
 
 	^ Rudesheim TouchBar Presenter Demo
 		newApplication:	application.
-]
-
-{ #category : 'running' }
-MacTestTouchBarRudesheimTest >> setUp [
-	super setUp.
-
-	OSPlatform current isMacOS
-		ifFalse:
-		[
-			^ self skip.
-		].
 ]

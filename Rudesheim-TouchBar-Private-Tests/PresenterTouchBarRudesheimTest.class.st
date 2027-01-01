@@ -1,8 +1,9 @@
 Class {
 	#name : 'PresenterTouchBarRudesheimTest',
 	#superclass : 'MacTestTouchBarRudesheimTest',
-	#category : 'Rudesheim-TouchBar-Private-Tests',
-	#package : 'Rudesheim-TouchBar-Private-Tests'
+	#category : 'Rudesheim-TouchBar-Private-Tests-Presenter',
+	#package : 'Rudesheim-TouchBar-Private-Tests',
+	#tag : 'Presenter'
 }
 
 { #category : 'tests' }

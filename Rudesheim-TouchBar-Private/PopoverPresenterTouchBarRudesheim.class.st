@@ -15,7 +15,7 @@ Class {
 	#tag : 'Presenter'
 }
 
-{ #category : 'accessing' }
+{ #category : 'specs' }
 PopoverPresenterTouchBarRudesheim class >> adapterName [
 	^ #TouchBarPopoverAdapter.
 ]

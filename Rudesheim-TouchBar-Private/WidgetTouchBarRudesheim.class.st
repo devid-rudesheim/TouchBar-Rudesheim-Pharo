@@ -23,25 +23,17 @@ item: anItemObjectObjectiveCRudesheim [
 ]
 
 { #category : 'building' }
-WidgetTouchBarRudesheim >> asTouchBar [
-	"A single item as a Touch Bar of its own."
-	^ Rudesheim TouchBar ContainerWidget new
-		add:	self;
-		asTouchBar.
-]
-
-{ #category : 'building' }
 WidgetTouchBarRudesheim >> addViewsTo: aStackViewObjectObjectiveCRudesheim [
 	aStackViewObjectObjectiveCRudesheim
 		addArrangedSubview:	self item view.
 ]
 
-{ #category : 'installation' }
-WidgetTouchBarRudesheim >> install [
-	"A single item as the whole Touch Bar of the application."
+{ #category : 'building' }
+WidgetTouchBarRudesheim >> asTouchBar [
+	"A single item as a Touch Bar of its own."
 	^ Rudesheim TouchBar ContainerWidget new
 		add:	self;
-		install.
+		asTouchBar.
 ]
 
 { #category : 'testing' }
@@ -57,6 +49,14 @@ WidgetTouchBarRudesheim >> identifier [
 { #category : 'accessing' }
 WidgetTouchBarRudesheim >> identifier: anIdentifierString [
 	identifier := anIdentifierString.
+]
+
+{ #category : 'installation' }
+WidgetTouchBarRudesheim >> install [
+	"A single item as the whole Touch Bar of the application."
+	^ Rudesheim TouchBar ContainerWidget new
+		add:	self;
+		install.
 ]
 
 { #category : 'accessing' }

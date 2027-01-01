@@ -1,24 +1,10 @@
 Class {
 	#name : 'PopoverAdapterTouchBarRudesheimTest',
 	#superclass : 'MacTestTouchBarRudesheimTest',
-	#category : 'Rudesheim-TouchBar-Private-Tests',
-	#package : 'Rudesheim-TouchBar-Private-Tests'
+	#category : 'Rudesheim-TouchBar-Private-Tests-Adapter',
+	#package : 'Rudesheim-TouchBar-Private-Tests',
+	#tag : 'Adapter'
 }
-
-{ #category : 'building' }
-PopoverAdapterTouchBarRudesheimTest >> newDemoPopoverPresenter [
-	|
-		application
-	|
-
-	application := SpApplication new.
-
-	application
-		useBackend:	#TouchBar.
-
-	^ Rudesheim TouchBar Presenter Popover Demo
-		newApplication:	application.
-]
 
 { #category : 'building' }
 PopoverAdapterTouchBarRudesheimTest >> itemsOfPopover: anItemObjectObjectiveCRudesheim [
@@ -46,6 +32,45 @@ PopoverAdapterTouchBarRudesheimTest >> itemsOfPopover: anItemObjectObjectiveCRud
 		].
 ]
 
+{ #category : 'building' }
+PopoverAdapterTouchBarRudesheimTest >> newDemoPopoverPresenter [
+	|
+		application
+	|
+
+	application := SpApplication new.
+
+	application
+		useBackend:	#TouchBar.
+
+	^ Rudesheim TouchBar Presenter Popover Demo
+		newApplication:	application.
+]
+
+{ #category : 'tests' }
+PopoverAdapterTouchBarRudesheimTest >> testButtonInThePopoverRunsItsAction [
+	|
+		presenter
+		widget
+	|
+
+	presenter := self newDemoPopoverPresenter.
+
+	widget :=
+		presenter
+			buildWithLayout:	presenter defaultLayout.
+
+	(
+		self
+			itemsOfPopover:	widget children first item
+	) first view
+		performClick:	nil.
+
+	self
+		assert:	presenter contentPresenter actionCount
+		equals:	1.
+]
+
 { #category : 'tests' }
 PopoverAdapterTouchBarRudesheimTest >> testButtonIsBuiltAsAPopoverItem [
 	|
@@ -66,31 +91,6 @@ PopoverAdapterTouchBarRudesheimTest >> testButtonIsBuiltAsAPopoverItem [
 	self
 		assert:	widget children first item class objectiveCClassName
 		equals:	'NSPopoverTouchBarItem'.
-]
-
-{ #category : 'tests' }
-PopoverAdapterTouchBarRudesheimTest >> testLabelIsShownOnTheCollapsedItem [
-	|
-		presenter
-		widget
-	|
-
-	presenter := self newDemoPopoverPresenter.
-
-	widget :=
-		presenter
-			buildWithLayout:	presenter defaultLayout.
-
-	self
-		assert:	widget children first item collapsedRepresentationLabel UTF8String
-		equals:	'More'.
-
-	presenter popover
-		label:	'Less'.
-
-	self
-		assert:	widget children first item collapsedRepresentationLabel UTF8String
-		equals:	'Less'.
 ]
 
 { #category : 'tests' }
@@ -124,27 +124,22 @@ PopoverAdapterTouchBarRudesheimTest >> testContentBecomesThePopoverTouchBar [
 ]
 
 { #category : 'tests' }
-PopoverAdapterTouchBarRudesheimTest >> testButtonInThePopoverRunsItsAction [
+PopoverAdapterTouchBarRudesheimTest >> testContentCanDismissAndPopUpThroughItsOwner [
 	|
 		presenter
-		widget
 	|
 
 	presenter := self newDemoPopoverPresenter.
 
-	widget :=
-		presenter
-			buildWithLayout:	presenter defaultLayout.
+	presenter
+		buildWithLayout:	presenter defaultLayout.
 
-	(
-		self
-			itemsOfPopover:	widget children first item
-	) first view
-		performClick:	nil.
+	presenter popover popup.
+	presenter contentPresenter owner dismiss.
 
 	self
-		assert:	presenter contentPresenter actionCount
-		equals:	1.
+		assert:	presenter contentPresenter owner
+		identicalTo:	presenter popover.
 ]
 
 { #category : 'tests' }
@@ -196,30 +191,6 @@ PopoverAdapterTouchBarRudesheimTest >> testContentMayBeASingleControl [
 ]
 
 { #category : 'tests' }
-PopoverAdapterTouchBarRudesheimTest >> testPopoverInsideAPopoverIsRejected [
-	|
-		presenter
-	|
-
-	presenter := self newDemoPopoverPresenter.
-
-	presenter popover
-		presenter:
-		(
-			presenter
-				instantiate:	Rudesheim TouchBar Presenter Popover Demo
-		).
-
-	self
-		should:
-		[
-			presenter
-				buildWithLayout:	presenter defaultLayout.
-		]
-		raise:	Rudesheim TouchBar NestedPopoverError.
-]
-
-{ #category : 'tests' }
 PopoverAdapterTouchBarRudesheimTest >> testDisablingTheButtonDisablesTheCollapsedItem [
 	|
 		presenter
@@ -237,6 +208,31 @@ PopoverAdapterTouchBarRudesheimTest >> testDisablingTheButtonDisablesTheCollapse
 
 	self
 		deny:	widget children first item collapsedRepresentation isEnabled.
+]
+
+{ #category : 'tests' }
+PopoverAdapterTouchBarRudesheimTest >> testLabelIsShownOnTheCollapsedItem [
+	|
+		presenter
+		widget
+	|
+
+	presenter := self newDemoPopoverPresenter.
+
+	widget :=
+		presenter
+			buildWithLayout:	presenter defaultLayout.
+
+	self
+		assert:	widget children first item collapsedRepresentationLabel UTF8String
+		equals:	'More'.
+
+	presenter popover
+		label:	'Less'.
+
+	self
+		assert:	widget children first item collapsedRepresentationLabel UTF8String
+		equals:	'Less'.
 ]
 
 { #category : 'tests' }
@@ -272,20 +268,25 @@ PopoverAdapterTouchBarRudesheimTest >> testNewPresenterReplacesThePopoverTouchBa
 ]
 
 { #category : 'tests' }
-PopoverAdapterTouchBarRudesheimTest >> testContentCanDismissAndPopUpThroughItsOwner [
+PopoverAdapterTouchBarRudesheimTest >> testPopoverInsideAPopoverIsRejected [
 	|
 		presenter
 	|
 
 	presenter := self newDemoPopoverPresenter.
 
-	presenter
-		buildWithLayout:	presenter defaultLayout.
-
-	presenter popover popup.
-	presenter contentPresenter owner dismiss.
+	presenter popover
+		presenter:
+		(
+			presenter
+				instantiate:	Rudesheim TouchBar Presenter Popover Demo
+		).
 
 	self
-		assert:	presenter contentPresenter owner
-		identicalTo:	presenter popover.
+		should:
+		[
+			presenter
+				buildWithLayout:	presenter defaultLayout.
+		]
+		raise:	Rudesheim TouchBar Error NestedPopover.
 ]
