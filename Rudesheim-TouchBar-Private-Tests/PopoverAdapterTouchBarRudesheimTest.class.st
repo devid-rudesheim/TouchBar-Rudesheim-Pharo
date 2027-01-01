@@ -16,7 +16,7 @@ PopoverAdapterTouchBarRudesheimTest >> newDemoPopoverPresenter [
 	application
 		useBackend:	#TouchBar.
 
-	^ DemoPopoverPresenterTouchBarRudesheim
+	^ Rudesheim TouchBar Presenter Popover Demo
 		newApplication:	application.
 ]
 
@@ -207,7 +207,7 @@ PopoverAdapterTouchBarRudesheimTest >> testPopoverInsideAPopoverIsRejected [
 		presenter:
 		(
 			presenter
-				instantiate:	DemoPopoverPresenterTouchBarRudesheim
+				instantiate:	Rudesheim TouchBar Presenter Popover Demo
 		).
 
 	self

@@ -168,7 +168,7 @@ ScrollableAdapterTouchBarRudesheimTest >> testScrolledPresenterIsAccepted [
 					with:
 					(
 						presenter
-							instantiate:	DemoPresenterTouchBarRudesheim
+							instantiate:	Rudesheim TouchBar Presenter Demo
 					)
 			).
 
@@ -192,7 +192,7 @@ ScrollableAdapterTouchBarRudesheimTest >> testScrollableContentOfAPopover [
 	presenter := self newDemoPresenter.
 
 	presenter :=
-		DemoPopoverPresenterTouchBarRudesheim
+		Rudesheim TouchBar Presenter Popover Demo
 			newApplication:	presenter application.
 
 	presenter contentPresenter
@@ -248,7 +248,7 @@ ScrollableAdapterTouchBarRudesheimTest >> testPopoverCannotBeScrolled [
 	presenter := self newDemoPresenter.
 
 	presenter :=
-		DemoPopoverPresenterTouchBarRudesheim
+		Rudesheim TouchBar Presenter Popover Demo
 			newApplication:	presenter application.
 
 	self
@@ -312,14 +312,14 @@ ScrollableAdapterTouchBarRudesheimTest >> testLongRowIsNarrowerThanItsContent [
 			self
 				widthOf:	widget item view
 		)
-		equals:	ScrollableAdapterTouchBarRudesheim maximumWidth.
+		equals:	Rudesheim TouchBar ScrollableAdapter maximumWidth.
 
 	self
 		assert:
 		(
 			self
 				widthOf:	widget item view documentView
-		) > ScrollableAdapterTouchBarRudesheim maximumWidth.
+		) > Rudesheim TouchBar ScrollableAdapter maximumWidth.
 ]
 
 { #category : 'private' }

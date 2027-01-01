@@ -60,3 +60,12 @@ TouchBarRudesheimTest >> testMembers [
 		equals:	WidgetTouchBarRudesheim;
 		yourself.
 ]
+
+{ #category : 'tests' }
+TouchBarRudesheimTest >> testDemoMembers [
+	self
+		assert:	Rudesheim TouchBar Presenter Demo
+		equals:	DemoPresenterTouchBarRudesheim;
+		assert:	Rudesheim TouchBar Presenter Popover Demo
+		equals:	DemoPopoverPresenterTouchBarRudesheim.
+]

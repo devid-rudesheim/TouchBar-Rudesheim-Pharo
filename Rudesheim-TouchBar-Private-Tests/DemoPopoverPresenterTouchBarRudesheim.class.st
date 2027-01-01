@@ -35,12 +35,12 @@ DemoPopoverPresenterTouchBarRudesheim >> initializePresenters [
 		contentPresenter:
 		(
 			self
-				instantiate:	DemoPresenterTouchBarRudesheim
+				instantiate:	Rudesheim TouchBar Presenter Demo
 		);
 		popover:
 		(
 			self
-				instantiate:	PopoverPresenterTouchBarRudesheim
+				instantiate:	Rudesheim TouchBar Presenter Popover
 		).
 
 	self popover
