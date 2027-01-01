@@ -55,6 +55,42 @@ MyTouchBarPresenter >> defaultLayout [
 ]
 ```
 
+A child presenter can be folded into a popover with `Rudesheim TouchBar Presenter Popover`. A tap opens the
+child in place of the Touch Bar, and the close button of the popover or `dismiss` closes it; the child can send
+`self owner dismiss`. The child stays open while its buttons are tapped.
+
+```smalltalk
+MyTouchBarPresenter >> initializePresenters [
+	expressions := self instantiate: ExpressionPresenter.
+	face := self instantiate: Rudesheim TouchBar Presenter Popover.
+	face
+		label: '🙂';
+		presenter: expressions
+]
+
+MyTouchBarPresenter >> defaultLayout [
+	^ SpBoxLayout newLeftToRight
+		add: face;
+		yourself
+]
+```
+
+A popover cannot be inside the child of another one: AppKit closes both popovers, so `NestedPopoverError` is
+signalled.
+
+A row too long for the Touch Bar can be scrolled with a finger: wrap it in `SpScrollableLayout`.
+
+```smalltalk
+MyExpressionPresenter >> defaultLayout [
+	^ SpScrollableLayout with: (SpBoxLayout newLeftToRight
+		add: first;
+		add: second;
+		yourself)
+]
+```
+
+A popover cannot be inside a scrollable layout (`ScrolledPopoverError`).
+
 The Touch Bar shown belongs to the frontmost application, so bring Pharo to the front to see it.
 `presenter close` removes the Touch Bar again.
 
@@ -63,6 +99,7 @@ The Touch Bar shown belongs to the frontmost application, so bring Pharo to the 
 ```
 Rudesheim TouchBar                   TouchBarRudesheim
   Presenter                          PresenterTouchBarRudesheim
+    Popover                          PopoverPresenterTouchBarRudesheim
   Backend                            BackendTouchBarRudesheim
   Configuration                      ConfigurationTouchBarRudesheim
   AdapterBindings                    AdapterBindingsTouchBarRudesheim
@@ -70,13 +107,19 @@ Rudesheim TouchBar                   TouchBarRudesheim
     BoxAdapter                       BoxAdapterTouchBarRudesheim
     ButtonAdapter                    ButtonAdapterTouchBarRudesheim
     SliderAdapter                    SliderAdapterTouchBarRudesheim
+    ScrollableAdapter                ScrollableAdapterTouchBarRudesheim
+    PopoverAdapter                   PopoverAdapterTouchBarRudesheim
   Widget                             WidgetTouchBarRudesheim
     ContainerWidget                  ContainerWidgetTouchBarRudesheim
+    PopoverWidget                    PopoverWidgetTouchBarRudesheim
+    ScrollableWidget                 ScrollableWidgetTouchBarRudesheim
   Bridge                             BridgeTouchBarRudesheim
   ActionTarget                       ActionTargetTouchBarRudesheim
   Error                              ErrorTouchBarRudesheim
     TargetClassError                 TargetClassErrorTouchBarRudesheim
     UnsupportedLayoutError           UnsupportedLayoutErrorTouchBarRudesheim
+    NestedPopoverError               NestedPopoverErrorTouchBarRudesheim
+    ScrolledPopoverError             ScrolledPopoverErrorTouchBarRudesheim
 ```
 
 `Rudesheim TouchBar` resolves to `TouchBarRudesheim`, following the same `<role><parent>` naming convention as
@@ -84,11 +127,11 @@ Rudesheim TouchBar                   TouchBarRudesheim
 
 ## Not supported yet
 
-- Presenters other than buttons and sliders (label, stepper, picker, popover, scrubber, color picker); other
+- Presenters other than buttons and sliders (label, stepper, picker, scrubber, color picker); other
   presenters fall back to the Spec2 stub adapters and show nothing.
 - Vertical box layouts (`UnsupportedLayoutError`), nested boxes, `constraints isExpand`.
 - Switching the Touch Bar per window.
-- Presenters made for the Touch Bar only, for parts that have no counterpart in Spec2.
+- Presenters made for the Touch Bar only, other than `Presenter Popover`, for parts that have no counterpart in Spec2.
 
 ## Requirements
 

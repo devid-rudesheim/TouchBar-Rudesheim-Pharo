@@ -24,7 +24,7 @@ MacTestTouchBarRudesheimTest >> newDemoPresenter [
 	application
 		useBackend:	#TouchBar.
 
-	^ DemoPresenterTouchBarRudesheim
+	^ Rudesheim TouchBar Presenter Demo
 		newApplication:	application.
 ]
 
