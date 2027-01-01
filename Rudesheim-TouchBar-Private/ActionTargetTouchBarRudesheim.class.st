@@ -186,7 +186,7 @@ ActionTargetTouchBarRudesheim >> registerObjectiveCClass [
 	classAddress isNull
 		ifTrue:
 		[
-			^ Rudesheim TouchBar TargetClassError new signal.
+			^ Rudesheim TouchBar TargetClassError signal.
 		].
 
 	library

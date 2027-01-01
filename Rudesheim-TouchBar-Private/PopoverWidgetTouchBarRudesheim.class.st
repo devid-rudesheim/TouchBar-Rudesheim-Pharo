@@ -11,10 +11,10 @@ Class {
 
 { #category : 'building' }
 PopoverWidgetTouchBarRudesheim >> addViewsTo: aStackViewObjectObjectiveCRudesheim [
-	^ Rudesheim TouchBar ScrolledPopoverError new signal.
+	^ Rudesheim TouchBar ScrolledPopoverError signal.
 ]
 
 { #category : 'testing' }
 PopoverWidgetTouchBarRudesheim >> ensureShowableInPopover [
-	^ Rudesheim TouchBar NestedPopoverError new signal.
+	^ Rudesheim TouchBar NestedPopoverError signal.
 ]
