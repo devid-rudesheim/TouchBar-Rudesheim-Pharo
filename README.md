@@ -145,6 +145,7 @@ them.
 
 The baseline loads these repositories:
 
+- `RudesheimKernel`: `github://devid-rudesheim/Kernel-Rudesheim-Pharo:develop`
 - `RudesheimObjectiveC`: `github://devid-rudesheim/Objective-C-Rudesheim-Pharo:develop`
 
 ## Groups

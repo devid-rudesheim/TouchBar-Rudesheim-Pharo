@@ -7,6 +7,17 @@ Class {
 }
 
 { #category : 'tests' }
+ScrollableWidgetTouchBarRudesheimTest >> testNilStackViewIsRejected [
+	self
+		should:
+		[
+			Rudesheim TouchBar ScrollableWidget new
+				stackView:	nil.
+		]
+		raise:	Rudesheim ShouldNotNil.
+]
+
+{ #category : 'tests' }
 ScrollableWidgetTouchBarRudesheimTest >> testStackViewIsKept [
 	self
 		assert:

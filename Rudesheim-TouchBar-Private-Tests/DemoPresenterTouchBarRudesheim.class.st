@@ -20,13 +20,13 @@ DemoPresenterTouchBarRudesheim >> actionCount [
 	^ actionCount
 		ifNil:
 		[
-			actionCount := self defaultActionCount.
+			actionCount := self defaultActionCount assertNotNilRudesheim.
 		].
 ]
 
 { #category : 'accessing' }
 DemoPresenterTouchBarRudesheim >> actionCount: anActionCountInteger [
-	actionCount := anActionCountInteger.
+	actionCount := anActionCountInteger assertNotNilRudesheim.
 ]
 
 { #category : 'accessing' }
@@ -36,7 +36,7 @@ DemoPresenterTouchBarRudesheim >> button [
 
 { #category : 'accessing' }
 DemoPresenterTouchBarRudesheim >> button: aButtonSpButtonPresenter [
-	button := aButtonSpButtonPresenter.
+	button := aButtonSpButtonPresenter assertNotNilRudesheim.
 ]
 
 { #category : 'defaults' }
@@ -85,7 +85,7 @@ DemoPresenterTouchBarRudesheim >> slider [
 
 { #category : 'accessing' }
 DemoPresenterTouchBarRudesheim >> slider: aSliderSpSliderPresenter [
-	slider := aSliderSpSliderPresenter.
+	slider := aSliderSpSliderPresenter assertNotNilRudesheim.
 ]
 
 { #category : 'accessing' }
@@ -95,5 +95,5 @@ DemoPresenterTouchBarRudesheim >> sliderValue [
 
 { #category : 'accessing' }
 DemoPresenterTouchBarRudesheim >> sliderValue: aSliderValueNumber [
-	sliderValue := aSliderValueNumber.
+	sliderValue := aSliderValueNumber assertNotNilRudesheim.
 ]

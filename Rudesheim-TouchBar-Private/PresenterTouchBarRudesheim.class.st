@@ -29,7 +29,7 @@ PresenterTouchBarRudesheim >> installedWidget [
 
 { #category : 'accessing' }
 PresenterTouchBarRudesheim >> installedWidget: aWidgetContainerWidgetTouchBarRudesheim [
-	installedWidget := aWidgetContainerWidgetTouchBarRudesheim.
+	installedWidget := aWidgetContainerWidgetTouchBarRudesheim assertNotNilRudesheim.
 ]
 
 { #category : 'showing' }

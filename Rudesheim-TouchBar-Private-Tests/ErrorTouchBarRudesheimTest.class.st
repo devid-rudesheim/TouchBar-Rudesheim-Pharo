@@ -7,6 +7,16 @@ Class {
 }
 
 { #category : 'tests' }
+ErrorTouchBarRudesheimTest >> testNewIsNotImplemented [
+	self
+		should:
+		[
+			Rudesheim TouchBar Error new.
+		]
+		raise:	ShouldNotImplement.
+]
+
+{ #category : 'tests' }
 ErrorTouchBarRudesheimTest >> testSignalAbstract [
 	self
 		should:
