@@ -1,6 +1,8 @@
 Class {
 	#name : 'PopoverAdapterTouchBarRudesheimTest',
-	#superclass : 'MacTestTouchBarRudesheimTest',
+	#superclass : 'TestCase',
+	#traits : 'TMacTestTouchBarRudesheimTest',
+	#classTraits : 'TMacTestTouchBarRudesheimTest classTrait',
 	#category : 'Rudesheim-TouchBar-Private-Tests-Adapter',
 	#package : 'Rudesheim-TouchBar-Private-Tests',
 	#tag : 'Adapter'
@@ -265,6 +267,17 @@ PopoverAdapterTouchBarRudesheimTest >> testNewPresenterReplacesThePopoverTouchBa
 				itemsOfPopover:	widget children first item
 		) size
 		equals:	1.
+]
+
+{ #category : 'tests' }
+PopoverAdapterTouchBarRudesheimTest >> testNilLabelIsRejected [
+	self
+		should:
+		[
+			self newDemoPopoverPresenter popover
+				label:	nil.
+		]
+		raise:	Rudesheim ShouldNotNil.
 ]
 
 { #category : 'tests' }

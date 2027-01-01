@@ -1,6 +1,8 @@
 Class {
 	#name : 'ScrollableAdapterTouchBarRudesheimTest',
-	#superclass : 'MacTestTouchBarRudesheimTest',
+	#superclass : 'TestCase',
+	#traits : 'TMacTestTouchBarRudesheimTest',
+	#classTraits : 'TMacTestTouchBarRudesheimTest classTrait',
 	#category : 'Rudesheim-TouchBar-Private-Tests-Adapter',
 	#package : 'Rudesheim-TouchBar-Private-Tests',
 	#tag : 'Adapter'
@@ -143,6 +145,17 @@ ScrollableAdapterTouchBarRudesheimTest >> testLongRowIsNarrowerThanItsContent [
 			self
 				widthOf:	widget item view documentView
 		) > Rudesheim TouchBar ScrollableAdapter maximumWidth.
+]
+
+{ #category : 'tests' }
+ScrollableAdapterTouchBarRudesheimTest >> testNilLayoutIsRejected [
+	self
+		should:
+		[
+			Rudesheim TouchBar ScrollableAdapter new
+				layout:	nil.
+		]
+		raise:	Rudesheim ShouldNotNil.
 ]
 
 { #category : 'tests' }

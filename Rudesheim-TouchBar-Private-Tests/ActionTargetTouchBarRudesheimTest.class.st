@@ -15,7 +15,7 @@ ActionTargetTouchBarRudesheimTest >> logged [
 	^ logged
 		ifNil:
 		[
-			logged := OrderedCollection new.
+			logged := OrderedCollection new assertNotNilRudesheim.
 		].
 ]
 
@@ -41,7 +41,7 @@ ActionTargetTouchBarRudesheimTest >> target [
 
 { #category : 'accessing' }
 ActionTargetTouchBarRudesheimTest >> target: anActionTargetActionTargetTouchBarRudesheim [
-	target := anActionTargetActionTargetTouchBarRudesheim.
+	target := anActionTargetActionTargetTouchBarRudesheim assertNotNilRudesheim.
 ]
 
 { #category : 'tests' }
@@ -121,6 +121,17 @@ ActionTargetTouchBarRudesheimTest >> testDispatchRunsTheHandlerOfTheSender [
 	self
 		assert:	self logged
 		equals:	OrderedCollection new.
+]
+
+{ #category : 'tests' }
+ActionTargetTouchBarRudesheimTest >> testNilLogBlockIsRejected [
+	self
+		should:
+		[
+			self target
+				logBlock:	nil.
+		]
+		raise:	Rudesheim ShouldNotNil.
 ]
 
 { #category : 'tests' }

@@ -54,7 +54,7 @@ ActionTargetTouchBarRudesheim class >> uniqueInstance [
 	^ uniqueInstance
 		ifNil:
 		[
-			uniqueInstance := self defaultUniqueInstance.
+			uniqueInstance := self defaultUniqueInstance assertNotNilRudesheim.
 		].
 ]
 
@@ -63,7 +63,7 @@ ActionTargetTouchBarRudesheim >> callback [
 	^ callback
 		ifNil:
 		[
-			callback := self defaultCallback.
+			callback := self defaultCallback assertNotNilRudesheim.
 		].
 ]
 
@@ -131,7 +131,7 @@ ActionTargetTouchBarRudesheim >> handlers [
 	^ handlers
 		ifNil:
 		[
-			handlers := self defaultHandlers.
+			handlers := self defaultHandlers assertNotNilRudesheim.
 		].
 ]
 
@@ -146,13 +146,13 @@ ActionTargetTouchBarRudesheim >> logBlock [
 	^ logBlock
 		ifNil:
 		[
-			logBlock := self defaultLogBlock.
+			logBlock := self defaultLogBlock assertNotNilRudesheim.
 		].
 ]
 
 { #category : 'accessing' }
 ActionTargetTouchBarRudesheim >> logBlock: aLogBlockBlockClosure [
-	logBlock := aLogBlockBlockClosure.
+	logBlock := aLogBlockBlockClosure assertNotNilRudesheim.
 ]
 
 { #category : 'accessing' }
@@ -160,7 +160,7 @@ ActionTargetTouchBarRudesheim >> objectiveCTarget [
 	^ objectiveCTarget
 		ifNil:
 		[
-			objectiveCTarget := self defaultObjectiveCTarget.
+			objectiveCTarget := self defaultObjectiveCTarget assertNotNilRudesheim.
 		].
 ]
 

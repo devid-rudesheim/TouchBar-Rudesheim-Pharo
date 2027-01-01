@@ -1,21 +1,15 @@
 "
-Base of the tests that need the Objective-C runtime of macOS.
+What the tests that need the Objective-C runtime of macOS share.
 "
-Class {
-	#name : 'MacTestTouchBarRudesheimTest',
-	#superclass : 'TestCase',
+Trait {
+	#name : 'TMacTestTouchBarRudesheimTest',
 	#category : 'Rudesheim-TouchBar-Private-Tests-Support',
 	#package : 'Rudesheim-TouchBar-Private-Tests',
 	#tag : 'Support'
 }
 
-{ #category : 'testing' }
-MacTestTouchBarRudesheimTest class >> isAbstract [
-	^ self == MacTestTouchBarRudesheimTest.
-]
-
 { #category : 'building' }
-MacTestTouchBarRudesheimTest >> newDemoPresenter [
+TMacTestTouchBarRudesheimTest >> newDemoPresenter [
 	|
 		application
 	|

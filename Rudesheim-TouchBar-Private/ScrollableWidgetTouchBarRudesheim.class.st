@@ -39,5 +39,5 @@ ScrollableWidgetTouchBarRudesheim >> stackView [
 
 { #category : 'accessing' }
 ScrollableWidgetTouchBarRudesheim >> stackView: aStackViewObjectObjectiveCRudesheim [
-	stackView := aStackViewObjectObjectiveCRudesheim.
+	stackView := aStackViewObjectObjectiveCRudesheim assertNotNilRudesheim.
 ]
