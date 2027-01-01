@@ -27,7 +27,7 @@ PopoverAdapterTouchBarRudesheim >> buildContentTouchBar [
 	^ widget asTouchBar.
 ]
 
-{ #category : 'building' }
+{ #category : 'factory' }
 PopoverAdapterTouchBarRudesheim >> buildWidget [
 	|
 		identifier

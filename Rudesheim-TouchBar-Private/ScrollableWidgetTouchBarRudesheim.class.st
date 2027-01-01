@@ -12,6 +12,20 @@ Class {
 	#tag : 'Widget'
 }
 
+{ #category : 'instance creation' }
+ScrollableWidgetTouchBarRudesheim class >> identifier: anIdentifierString
+item: anItemObjectObjectiveCRudesheim
+stackView: aStackViewObjectObjectiveCRudesheim [
+	^
+	(
+		self
+			identifier:	anIdentifierString
+			item:	anItemObjectObjectiveCRudesheim
+	)
+		stackView:	aStackViewObjectObjectiveCRudesheim;
+		yourself.
+]
+
 { #category : 'building' }
 ScrollableWidgetTouchBarRudesheim >> add: aWidgetWidgetTouchBarRudesheim [
 	aWidgetWidgetTouchBarRudesheim
@@ -26,18 +40,4 @@ ScrollableWidgetTouchBarRudesheim >> stackView [
 { #category : 'accessing' }
 ScrollableWidgetTouchBarRudesheim >> stackView: aStackViewObjectObjectiveCRudesheim [
 	stackView := aStackViewObjectObjectiveCRudesheim.
-]
-
-{ #category : 'instance creation' }
-ScrollableWidgetTouchBarRudesheim class >> identifier: anIdentifierString
-item: anItemObjectObjectiveCRudesheim
-stackView: aStackViewObjectObjectiveCRudesheim [
-	^
-	(
-		self
-			identifier:	anIdentifierString
-			item:	anItemObjectObjectiveCRudesheim
-	)
-		stackView:	aStackViewObjectObjectiveCRudesheim;
-		yourself.
 ]

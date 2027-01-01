@@ -91,12 +91,12 @@ AbstractAdapterTouchBarRudesheim >> hSpaceFill [
 	^ self.
 ]
 
-{ #category : 'testing' }
+{ #category : 'visibility' }
 AbstractAdapterTouchBarRudesheim >> isVisible [
 	^ true.
 ]
 
-{ #category : 'spec protocol' }
+{ #category : 'protocol' }
 AbstractAdapterTouchBarRudesheim >> layout: aLayoutObject [
 	^ self.
 ]

@@ -14,7 +14,7 @@ SliderAdapterTouchBarRudesheim class >> adaptingName [
 	^ #SliderAdapter.
 ]
 
-{ #category : 'building' }
+{ #category : 'factory' }
 SliderAdapterTouchBarRudesheim >> buildWidget [
 	|
 		identifier
