@@ -57,8 +57,38 @@ TouchBarRudesheim class >> Error [
 ]
 
 { #category : 'namespace' }
+TouchBarRudesheim class >> NestedPopoverError [
+	^ NestedPopoverErrorTouchBarRudesheim.
+]
+
+{ #category : 'namespace' }
+TouchBarRudesheim class >> PopoverAdapter [
+	^ PopoverAdapterTouchBarRudesheim.
+]
+
+{ #category : 'namespace' }
+TouchBarRudesheim class >> PopoverWidget [
+	^ PopoverWidgetTouchBarRudesheim.
+]
+
+{ #category : 'namespace' }
 TouchBarRudesheim class >> Presenter [
 	^ PresenterTouchBarRudesheim.
+]
+
+{ #category : 'namespace' }
+TouchBarRudesheim class >> ScrollableAdapter [
+	^ ScrollableAdapterTouchBarRudesheim.
+]
+
+{ #category : 'namespace' }
+TouchBarRudesheim class >> ScrollableWidget [
+	^ ScrollableWidgetTouchBarRudesheim.
+]
+
+{ #category : 'namespace' }
+TouchBarRudesheim class >> ScrolledPopoverError [
+	^ ScrolledPopoverErrorTouchBarRudesheim.
 ]
 
 { #category : 'namespace' }
