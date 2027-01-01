@@ -93,10 +93,7 @@ ContainerWidgetTouchBarRudesheim >> addViewsTo: aStackViewObjectObjectiveCRudesh
 { #category : 'testing' }
 ContainerWidgetTouchBarRudesheim >> ensureShowableInPopover [
 	self children
-		do:
-		[ :each |
-			each ensureShowableInPopover.
-		].
+		do:	#ensureShowableInPopover.
 ]
 
 { #category : 'installation' }
