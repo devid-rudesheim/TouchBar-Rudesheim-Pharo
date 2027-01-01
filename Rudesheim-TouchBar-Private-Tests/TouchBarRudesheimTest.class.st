@@ -38,6 +38,20 @@ TouchBarRudesheimTest >> testMembers [
 		equals:	PresenterTouchBarRudesheim;
 		assert:	root SliderAdapter
 		equals:	SliderAdapterTouchBarRudesheim;
+		assert:	root PopoverAdapter
+		equals:	PopoverAdapterTouchBarRudesheim;
+		assert:	root ScrollableAdapter
+		equals:	ScrollableAdapterTouchBarRudesheim;
+		assert:	root ScrollableWidget
+		equals:	ScrollableWidgetTouchBarRudesheim;
+		assert:	root ScrolledPopoverError
+		equals:	ScrolledPopoverErrorTouchBarRudesheim;
+		assert:	root PopoverPresenter
+		equals:	PopoverPresenterTouchBarRudesheim;
+		assert:	root NestedPopoverError
+		equals:	NestedPopoverErrorTouchBarRudesheim;
+		assert:	root PopoverWidget
+		equals:	PopoverWidgetTouchBarRudesheim;
 		assert:	root TargetClassError
 		equals:	TargetClassErrorTouchBarRudesheim;
 		assert:	root UnsupportedLayoutError

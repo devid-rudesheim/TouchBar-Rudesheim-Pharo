@@ -32,7 +32,9 @@ AdapterBindingsTouchBarRudesheimTest >> testAllAdapters [
 		{
 			Rudesheim TouchBar BoxAdapter.
 			Rudesheim TouchBar ButtonAdapter.
-			Rudesheim TouchBar SliderAdapter
+			Rudesheim TouchBar SliderAdapter.
+			Rudesheim TouchBar PopoverAdapter.
+			Rudesheim TouchBar ScrollableAdapter
 		} asSet.
 ]
 

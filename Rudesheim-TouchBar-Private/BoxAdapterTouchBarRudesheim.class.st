@@ -63,6 +63,13 @@ BoxAdapterTouchBarRudesheim >> children [
 	^ self widget children.
 ]
 
+{ #category : 'building' }
+BoxAdapterTouchBarRudesheim >> scrolledWidgetTouchBarRudesheimOwnedBy: aPresenterSpPresenter
+selector: aSelectorSymbol [
+	"A box layout scrolled directly, without a presenter of its own."
+	^ self widget.
+]
+
 { #category : 'testing' }
 BoxAdapterTouchBarRudesheim >> isSpLayout [
 	^ true.

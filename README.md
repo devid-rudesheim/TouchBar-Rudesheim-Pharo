@@ -55,6 +55,42 @@ MyTouchBarPresenter >> defaultLayout [
 ]
 ```
 
+A child presenter can be folded into a popover with `Rudesheim TouchBar PopoverPresenter`. A tap opens the
+child in place of the Touch Bar, and the close button of the popover or `dismiss` closes it; the child can send
+`self owner dismiss`. The child stays open while its buttons are tapped.
+
+```smalltalk
+MyTouchBarPresenter >> initializePresenters [
+	expressions := self instantiate: ExpressionPresenter.
+	face := self instantiate: Rudesheim TouchBar PopoverPresenter.
+	face
+		label: '🙂';
+		presenter: expressions
+]
+
+MyTouchBarPresenter >> defaultLayout [
+	^ SpBoxLayout newLeftToRight
+		add: face;
+		yourself
+]
+```
+
+A popover cannot be inside the child of another one: AppKit closes both popovers, so `NestedPopoverError` is
+signalled.
+
+A row too long for the Touch Bar can be scrolled with a finger: wrap it in `SpScrollableLayout`.
+
+```smalltalk
+MyExpressionPresenter >> defaultLayout [
+	^ SpScrollableLayout with: (SpBoxLayout newLeftToRight
+		add: first;
+		add: second;
+		yourself)
+]
+```
+
+A popover cannot be inside a scrollable layout (`ScrolledPopoverError`).
+
 The Touch Bar shown belongs to the frontmost application, so bring Pharo to the front to see it.
 `presenter close` removes the Touch Bar again.
 
@@ -63,6 +99,7 @@ The Touch Bar shown belongs to the frontmost application, so bring Pharo to the 
 ```
 Rudesheim TouchBar                   TouchBarRudesheim
   Presenter                          PresenterTouchBarRudesheim
+  PopoverPresenter                   PopoverPresenterTouchBarRudesheim
   Backend                            BackendTouchBarRudesheim
   Configuration                      ConfigurationTouchBarRudesheim
   AdapterBindings                    AdapterBindingsTouchBarRudesheim
@@ -70,13 +107,19 @@ Rudesheim TouchBar                   TouchBarRudesheim
     BoxAdapter                       BoxAdapterTouchBarRudesheim
     ButtonAdapter                    ButtonAdapterTouchBarRudesheim
     SliderAdapter                    SliderAdapterTouchBarRudesheim
+    ScrollableAdapter                ScrollableAdapterTouchBarRudesheim
+    PopoverAdapter                   PopoverAdapterTouchBarRudesheim
   Widget                             WidgetTouchBarRudesheim
     ContainerWidget                  ContainerWidgetTouchBarRudesheim
+    PopoverWidget                    PopoverWidgetTouchBarRudesheim
+    ScrollableWidget                 ScrollableWidgetTouchBarRudesheim
   Bridge                             BridgeTouchBarRudesheim
   ActionTarget                       ActionTargetTouchBarRudesheim
   Error                              ErrorTouchBarRudesheim
     TargetClassError                 TargetClassErrorTouchBarRudesheim
     UnsupportedLayoutError           UnsupportedLayoutErrorTouchBarRudesheim
+    NestedPopoverError               NestedPopoverErrorTouchBarRudesheim
+    ScrolledPopoverError             ScrolledPopoverErrorTouchBarRudesheim
 ```
 
 `Rudesheim TouchBar` resolves to `TouchBarRudesheim`, following the same `<role><parent>` naming convention as

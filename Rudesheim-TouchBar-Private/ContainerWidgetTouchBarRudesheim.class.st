@@ -80,6 +80,25 @@ ContainerWidgetTouchBarRudesheim >> defaultChildren [
 	^ OrderedCollection new.
 ]
 
+{ #category : 'building' }
+ContainerWidgetTouchBarRudesheim >> addViewsTo: aStackViewObjectObjectiveCRudesheim [
+	self children
+		do:
+		[ :each |
+			each
+				addViewsTo:	aStackViewObjectObjectiveCRudesheim.
+		].
+]
+
+{ #category : 'testing' }
+ContainerWidgetTouchBarRudesheim >> ensureShowableInPopover [
+	self children
+		do:
+		[ :each |
+			each ensureShowableInPopover.
+		].
+]
+
 { #category : 'installation' }
 ContainerWidgetTouchBarRudesheim >> install [
 	self bridge
