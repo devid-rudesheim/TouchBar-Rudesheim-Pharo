@@ -46,7 +46,7 @@ TouchBarRudesheimTest >> testMembers [
 		equals:	ScrollableWidgetTouchBarRudesheim;
 		assert:	root ScrolledPopoverError
 		equals:	ScrolledPopoverErrorTouchBarRudesheim;
-		assert:	root PopoverPresenter
+		assert:	root Presenter Popover
 		equals:	PopoverPresenterTouchBarRudesheim;
 		assert:	root NestedPopoverError
 		equals:	NestedPopoverErrorTouchBarRudesheim;

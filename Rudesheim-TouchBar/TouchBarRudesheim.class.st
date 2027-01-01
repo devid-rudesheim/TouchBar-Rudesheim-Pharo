@@ -67,11 +67,6 @@ TouchBarRudesheim class >> PopoverAdapter [
 ]
 
 { #category : 'namespace' }
-TouchBarRudesheim class >> PopoverPresenter [
-	^ PopoverPresenterTouchBarRudesheim.
-]
-
-{ #category : 'namespace' }
 TouchBarRudesheim class >> PopoverWidget [
 	^ PopoverWidgetTouchBarRudesheim.
 ]

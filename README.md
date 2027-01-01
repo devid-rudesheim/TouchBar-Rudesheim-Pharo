@@ -55,14 +55,14 @@ MyTouchBarPresenter >> defaultLayout [
 ]
 ```
 
-A child presenter can be folded into a popover with `Rudesheim TouchBar PopoverPresenter`. A tap opens the
+A child presenter can be folded into a popover with `Rudesheim TouchBar Presenter Popover`. A tap opens the
 child in place of the Touch Bar, and the close button of the popover or `dismiss` closes it; the child can send
 `self owner dismiss`. The child stays open while its buttons are tapped.
 
 ```smalltalk
 MyTouchBarPresenter >> initializePresenters [
 	expressions := self instantiate: ExpressionPresenter.
-	face := self instantiate: Rudesheim TouchBar PopoverPresenter.
+	face := self instantiate: Rudesheim TouchBar Presenter Popover.
 	face
 		label: '🙂';
 		presenter: expressions
@@ -99,7 +99,7 @@ The Touch Bar shown belongs to the frontmost application, so bring Pharo to the 
 ```
 Rudesheim TouchBar                   TouchBarRudesheim
   Presenter                          PresenterTouchBarRudesheim
-  PopoverPresenter                   PopoverPresenterTouchBarRudesheim
+    Popover                          PopoverPresenterTouchBarRudesheim
   Backend                            BackendTouchBarRudesheim
   Configuration                      ConfigurationTouchBarRudesheim
   AdapterBindings                    AdapterBindingsTouchBarRudesheim
@@ -131,7 +131,7 @@ Rudesheim TouchBar                   TouchBarRudesheim
   presenters fall back to the Spec2 stub adapters and show nothing.
 - Vertical box layouts (`UnsupportedLayoutError`), nested boxes, `constraints isExpand`.
 - Switching the Touch Bar per window.
-- Presenters made for the Touch Bar only, other than `PopoverPresenter`, for parts that have no counterpart in Spec2.
+- Presenters made for the Touch Bar only, other than `Presenter Popover`, for parts that have no counterpart in Spec2.
 
 ## Requirements
 

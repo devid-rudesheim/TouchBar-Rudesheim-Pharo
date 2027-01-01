@@ -12,6 +12,11 @@ Class {
 	#tag : 'Presenter'
 }
 
+{ #category : 'namespace' }
+PresenterTouchBarRudesheim class >> Popover [
+	^ PopoverPresenterTouchBarRudesheim.
+]
+
 { #category : 'closing' }
 PresenterTouchBarRudesheim >> close [
 	Rudesheim TouchBar Bridge uniqueInstance uninstallTouchBar.

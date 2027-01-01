@@ -1,7 +1,7 @@
 "
 A Touch Bar item that folds a child presenter away: it shows #label, and a tap on it shows #presenter in place of the Touch Bar, until the close button of the popover or #dismiss. The child stays shown while its items are used, and it can close the popover with `self owner dismiss`.
 
-Use `self instantiate: Rudesheim TouchBar PopoverPresenter` and lay it out like any other presenter. A popover cannot be inside the child of another popover.
+Use `self instantiate: Rudesheim TouchBar Presenter Popover` and lay it out like any other presenter. A popover cannot be inside the child of another popover.
 "
 Class {
 	#name : 'PopoverPresenterTouchBarRudesheim',
