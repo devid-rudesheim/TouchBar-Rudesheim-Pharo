@@ -154,5 +154,5 @@ ScrollableAdapterTouchBarRudesheim >> layout [
 
 { #category : 'protocol' }
 ScrollableAdapterTouchBarRudesheim >> layout: aLayoutSpScrollableLayout [
-	layout := aLayoutSpScrollableLayout.
+	layout := aLayoutSpScrollableLayout assertNotNilRudesheim.
 ]

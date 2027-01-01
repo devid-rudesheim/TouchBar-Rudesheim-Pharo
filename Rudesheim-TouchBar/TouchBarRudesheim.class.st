@@ -1,6 +1,8 @@
 Class {
 	#name : 'TouchBarRudesheim',
 	#superclass : 'Object',
+	#traits : 'TShouldntNewRudesheim',
+	#classTraits : 'TShouldntNewRudesheim classTrait',
 	#category : 'Rudesheim-TouchBar-Namespace',
 	#package : 'Rudesheim-TouchBar',
 	#tag : 'Namespace'

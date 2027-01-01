@@ -30,6 +30,17 @@ BridgeTouchBarRudesheimTest >> testIdentifiersStartAtOne [
 ]
 
 { #category : 'tests' }
+BridgeTouchBarRudesheimTest >> testNilCounterIsRejected [
+	self
+		should:
+		[
+			Rudesheim TouchBar Bridge new
+				counter:	nil.
+		]
+		raise:	Rudesheim ShouldNotNil.
+]
+
+{ #category : 'tests' }
 BridgeTouchBarRudesheimTest >> testTargetIsTheUniqueActionTarget [
 	self
 		assert:	Rudesheim TouchBar Bridge new target

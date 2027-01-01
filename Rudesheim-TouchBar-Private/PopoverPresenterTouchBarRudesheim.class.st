@@ -35,13 +35,13 @@ PopoverPresenterTouchBarRudesheim >> label [
 	^ label
 		ifNil:
 		[
-			label := self defaultLabel.
+			label := self defaultLabel assertNotNilRudesheim.
 		].
 ]
 
 { #category : 'accessing' }
 PopoverPresenterTouchBarRudesheim >> label: aLabelString [
-	label := aLabelString.
+	label := aLabelString assertNotNilRudesheim.
 ]
 
 { #category : 'actions' }
@@ -59,7 +59,7 @@ PopoverPresenterTouchBarRudesheim >> presenter: aContentSpPresenter [
 	aContentSpPresenter
 		owner:	self.
 
-	presenter := aContentSpPresenter.
+	presenter := aContentSpPresenter assertNotNilRudesheim.
 ]
 
 { #category : 'events' }

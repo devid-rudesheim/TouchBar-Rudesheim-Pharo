@@ -20,7 +20,7 @@ DemoPopoverPresenterTouchBarRudesheim >> contentPresenter [
 
 { #category : 'accessing' }
 DemoPopoverPresenterTouchBarRudesheim >> contentPresenter: aContentDemoPresenterTouchBarRudesheim [
-	contentPresenter := aContentDemoPresenterTouchBarRudesheim.
+	contentPresenter := aContentDemoPresenterTouchBarRudesheim assertNotNilRudesheim.
 ]
 
 { #category : 'layout' }
@@ -56,5 +56,5 @@ DemoPopoverPresenterTouchBarRudesheim >> popover [
 
 { #category : 'accessing' }
 DemoPopoverPresenterTouchBarRudesheim >> popover: aPopoverPopoverPresenterTouchBarRudesheim [
-	popover := aPopoverPopoverPresenterTouchBarRudesheim.
+	popover := aPopoverPopoverPresenterTouchBarRudesheim assertNotNilRudesheim.
 ]

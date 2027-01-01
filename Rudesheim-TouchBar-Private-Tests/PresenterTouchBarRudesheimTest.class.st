@@ -1,6 +1,8 @@
 Class {
 	#name : 'PresenterTouchBarRudesheimTest',
-	#superclass : 'MacTestTouchBarRudesheimTest',
+	#superclass : 'TestCase',
+	#traits : 'TMacTestTouchBarRudesheimTest',
+	#classTraits : 'TMacTestTouchBarRudesheimTest classTrait',
 	#category : 'Rudesheim-TouchBar-Private-Tests-Presenter',
 	#package : 'Rudesheim-TouchBar-Private-Tests',
 	#tag : 'Presenter'
@@ -72,6 +74,17 @@ PresenterTouchBarRudesheimTest >> testItemsAreBuiltInLayoutOrder [
 	self
 		assert:	widget children last item class objectiveCClassName
 		equals:	'NSSliderTouchBarItem'.
+]
+
+{ #category : 'tests' }
+PresenterTouchBarRudesheimTest >> testNilInstalledWidgetIsRejected [
+	self
+		should:
+		[
+			self newDemoPresenter
+				installedWidget:	nil.
+		]
+		raise:	Rudesheim ShouldNotNil.
 ]
 
 { #category : 'tests' }

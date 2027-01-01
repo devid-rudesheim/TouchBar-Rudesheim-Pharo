@@ -4,6 +4,8 @@ Namespace of the errors signalled by Rudesheim TouchBar, reached as Rudesheim To
 Class {
 	#name : 'ErrorTouchBarRudesheim',
 	#superclass : 'Object',
+	#traits : 'TShouldntNewRudesheim',
+	#classTraits : 'TShouldntNewRudesheim classTrait',
 	#category : 'Rudesheim-TouchBar-Private-Error',
 	#package : 'Rudesheim-TouchBar-Private',
 	#tag : 'Error'

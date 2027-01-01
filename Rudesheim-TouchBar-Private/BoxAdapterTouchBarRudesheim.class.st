@@ -81,7 +81,7 @@ BoxAdapterTouchBarRudesheim >> layout: aLayoutSpBoxLayout [
 			^ Rudesheim TouchBar Error UnsupportedLayout signal.
 		].
 
-	layout := aLayoutSpBoxLayout.
+	layout := aLayoutSpBoxLayout assertNotNilRudesheim.
 ]
 
 { #category : 'building' }

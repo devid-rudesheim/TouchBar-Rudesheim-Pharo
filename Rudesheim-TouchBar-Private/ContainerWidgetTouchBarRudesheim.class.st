@@ -81,7 +81,7 @@ ContainerWidgetTouchBarRudesheim >> children [
 	^ children
 		ifNil:
 		[
-			children := self defaultChildren.
+			children := self defaultChildren assertNotNilRudesheim.
 		].
 ]
 
