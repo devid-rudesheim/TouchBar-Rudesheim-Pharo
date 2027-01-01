@@ -127,11 +127,11 @@ Rudesheim TouchBar                   TouchBarRudesheim
 
 ## Not supported yet
 
-- Presenters other than buttons and sliders (label, stepper, picker, popover, scrubber, color picker); other
+- Presenters other than buttons and sliders (label, stepper, picker, scrubber, color picker); other
   presenters fall back to the Spec2 stub adapters and show nothing.
 - Vertical box layouts (`UnsupportedLayoutError`), nested boxes, `constraints isExpand`.
 - Switching the Touch Bar per window.
-- Presenters made for the Touch Bar only, for parts that have no counterpart in Spec2.
+- Presenters made for the Touch Bar only, other than `PopoverPresenter`, for parts that have no counterpart in Spec2.
 
 ## Requirements
 
