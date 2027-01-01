@@ -48,7 +48,7 @@ WidgetTouchBarRudesheim >> identifier [
 
 { #category : 'accessing' }
 WidgetTouchBarRudesheim >> identifier: anIdentifierString [
-	identifier := anIdentifierString.
+	identifier := anIdentifierString assertNotNilRudesheim.
 ]
 
 { #category : 'installation' }
@@ -66,5 +66,5 @@ WidgetTouchBarRudesheim >> item [
 
 { #category : 'accessing' }
 WidgetTouchBarRudesheim >> item: anItemObjectObjectiveCRudesheim [
-	item := anItemObjectObjectiveCRudesheim.
+	item := anItemObjectObjectiveCRudesheim assertNotNilRudesheim.
 ]

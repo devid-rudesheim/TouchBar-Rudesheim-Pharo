@@ -24,3 +24,25 @@ WidgetTouchBarRudesheimTest >> testIdentifierAndItemAreKept [
 		equals:	'button';
 		yourself.
 ]
+
+{ #category : 'tests' }
+WidgetTouchBarRudesheimTest >> testNilIdentifierIsRejected [
+	self
+		should:
+		[
+			Rudesheim TouchBar Widget new
+				identifier:	nil.
+		]
+		raise:	Rudesheim ShouldNotNil.
+]
+
+{ #category : 'tests' }
+WidgetTouchBarRudesheimTest >> testNilItemIsRejected [
+	self
+		should:
+		[
+			Rudesheim TouchBar Widget new
+				item:	nil.
+		]
+		raise:	Rudesheim ShouldNotNil.
+]

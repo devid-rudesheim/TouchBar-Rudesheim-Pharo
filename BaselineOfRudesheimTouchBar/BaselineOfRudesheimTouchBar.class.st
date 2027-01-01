@@ -14,6 +14,12 @@ BaselineOfRudesheimTouchBar >> baseline: spec [
 		do:
 		[
 			spec
+				baseline:	'RudesheimKernel'
+				with:
+				[
+					spec
+						repository:	'github://devid-rudesheim/Kernel-Rudesheim-Pharo:develop'.
+				];
 				baseline:	'RudesheimObjectiveC'
 				with:
 				[
@@ -24,7 +30,7 @@ BaselineOfRudesheimTouchBar >> baseline: spec [
 				with:
 				[
 					spec
-						requires:	#( 'RudesheimObjectiveC' ).
+						requires:	#( 'RudesheimKernel' 'RudesheimObjectiveC' ).
 				];
 				package:	'Rudesheim-TouchBar'
 				with:

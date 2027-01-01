@@ -25,7 +25,7 @@ BridgeTouchBarRudesheim class >> uniqueInstance [
 	^ uniqueInstance
 		ifNil:
 		[
-			uniqueInstance := self defaultUniqueInstance.
+			uniqueInstance := self defaultUniqueInstance assertNotNilRudesheim.
 		].
 ]
 
@@ -43,13 +43,13 @@ BridgeTouchBarRudesheim >> counter [
 	^ counter
 		ifNil:
 		[
-			counter := self defaultCounter.
+			counter := self defaultCounter assertNotNilRudesheim.
 		].
 ]
 
 { #category : 'accessing' }
 BridgeTouchBarRudesheim >> counter: aCounterInteger [
-	counter := aCounterInteger.
+	counter := aCounterInteger assertNotNilRudesheim.
 ]
 
 { #category : 'defaults' }
