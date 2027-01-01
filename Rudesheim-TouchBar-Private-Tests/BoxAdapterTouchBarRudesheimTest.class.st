@@ -44,7 +44,7 @@ BoxAdapterTouchBarRudesheimTest >> testVerticalLayoutIsRejected [
 			adapter
 				layout:	SpBoxLayout newTopToBottom.
 		]
-		raise:	Rudesheim TouchBar UnsupportedLayoutError.
+		raise:	Rudesheim TouchBar Error UnsupportedLayout.
 
 	self
 		assert:	adapter layout

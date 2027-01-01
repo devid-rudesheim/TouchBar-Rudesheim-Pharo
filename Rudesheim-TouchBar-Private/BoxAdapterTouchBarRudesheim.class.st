@@ -78,7 +78,7 @@ BoxAdapterTouchBarRudesheim >> layout: aLayoutSpBoxLayout [
 	aLayoutSpBoxLayout isVertical
 		ifTrue:
 		[
-			^ Rudesheim TouchBar UnsupportedLayoutError signal.
+			^ Rudesheim TouchBar Error UnsupportedLayout signal.
 		].
 
 	layout := aLayoutSpBoxLayout.

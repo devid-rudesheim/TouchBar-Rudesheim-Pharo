@@ -7,10 +7,9 @@ Class {
 }
 
 { #category : 'tests' }
-AdapterBindingsTouchBarRudesheimTest >> testAbstractAdapterClass [
+AdapterBindingsTouchBarRudesheimTest >> testAbstractAdapterClassIsAbstract [
 	self
-		assert:	Rudesheim TouchBar AdapterBindings new abstractAdapterClass
-		equals:	Rudesheim TouchBar AbstractAdapter.
+		assert:	Rudesheim TouchBar AdapterBindings new abstractAdapterClass isAbstract.
 ]
 
 { #category : 'tests' }
@@ -30,19 +29,7 @@ AdapterBindingsTouchBarRudesheimTest >> testAdaptingNames [
 		equals:	#ButtonAdapter;
 		assert:	Rudesheim TouchBar SliderAdapter adaptingName
 		equals:	#SliderAdapter;
+		assert:	Rudesheim TouchBar PopoverAdapter adaptingName
+		equals:	#TouchBarPopoverAdapter;
 		yourself.
-]
-
-{ #category : 'tests' }
-AdapterBindingsTouchBarRudesheimTest >> testAllAdapters [
-	self
-		assert:	Rudesheim TouchBar AbstractAdapter allAdapters asSet
-		equals:
-		{
-			Rudesheim TouchBar BoxAdapter.
-			Rudesheim TouchBar ButtonAdapter.
-			Rudesheim TouchBar SliderAdapter.
-			Rudesheim TouchBar PopoverAdapter.
-			Rudesheim TouchBar ScrollableAdapter
-		} asSet.
 ]

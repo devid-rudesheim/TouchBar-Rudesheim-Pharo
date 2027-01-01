@@ -57,11 +57,6 @@ TouchBarRudesheim class >> Error [
 ]
 
 { #category : 'namespace' }
-TouchBarRudesheim class >> NestedPopoverError [
-	^ NestedPopoverErrorTouchBarRudesheim.
-]
-
-{ #category : 'namespace' }
 TouchBarRudesheim class >> PopoverAdapter [
 	^ PopoverAdapterTouchBarRudesheim.
 ]
@@ -87,23 +82,8 @@ TouchBarRudesheim class >> ScrollableWidget [
 ]
 
 { #category : 'namespace' }
-TouchBarRudesheim class >> ScrolledPopoverError [
-	^ ScrolledPopoverErrorTouchBarRudesheim.
-]
-
-{ #category : 'namespace' }
 TouchBarRudesheim class >> SliderAdapter [
 	^ SliderAdapterTouchBarRudesheim.
-]
-
-{ #category : 'namespace' }
-TouchBarRudesheim class >> TargetClassError [
-	^ TargetClassErrorTouchBarRudesheim.
-]
-
-{ #category : 'namespace' }
-TouchBarRudesheim class >> UnsupportedLayoutError [
-	^ UnsupportedLayoutErrorTouchBarRudesheim.
 ]
 
 { #category : 'namespace' }

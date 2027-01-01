@@ -3,7 +3,7 @@ Signalled when a popover button is inside the content of another popover button.
 "
 Class {
 	#name : 'NestedPopoverErrorTouchBarRudesheim',
-	#superclass : 'ErrorTouchBarRudesheim',
+	#superclass : 'AbstractErrorTouchBarRudesheim',
 	#category : 'Rudesheim-TouchBar-Private-Error',
 	#package : 'Rudesheim-TouchBar-Private',
 	#tag : 'Error'

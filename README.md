@@ -75,8 +75,8 @@ MyTouchBarPresenter >> defaultLayout [
 ]
 ```
 
-A popover cannot be inside the child of another one: AppKit closes both popovers, so `NestedPopoverError` is
-signalled.
+A popover cannot be inside the child of another one: AppKit closes both popovers, so `Rudesheim TouchBar Error NestedPopover`
+is signalled.
 
 A row too long for the Touch Bar can be scrolled with a finger: wrap it in `SpScrollableLayout`.
 
@@ -89,7 +89,7 @@ MyExpressionPresenter >> defaultLayout [
 ]
 ```
 
-A popover cannot be inside a scrollable layout (`ScrolledPopoverError`).
+A popover cannot be inside a scrollable layout (`Rudesheim TouchBar Error ScrolledPopover`).
 
 The Touch Bar shown belongs to the frontmost application, so bring Pharo to the front to see it.
 `presenter close` removes the Touch Bar again.
@@ -116,11 +116,15 @@ Rudesheim TouchBar                   TouchBarRudesheim
   Bridge                             BridgeTouchBarRudesheim
   ActionTarget                       ActionTargetTouchBarRudesheim
   Error                              ErrorTouchBarRudesheim
-    TargetClassError                 TargetClassErrorTouchBarRudesheim
-    UnsupportedLayoutError           UnsupportedLayoutErrorTouchBarRudesheim
-    NestedPopoverError               NestedPopoverErrorTouchBarRudesheim
-    ScrolledPopoverError             ScrolledPopoverErrorTouchBarRudesheim
+    Abstract                         AbstractErrorTouchBarRudesheim
+    TargetClass                      TargetClassErrorTouchBarRudesheim
+    UnsupportedLayout                UnsupportedLayoutErrorTouchBarRudesheim
+    NestedPopover                    NestedPopoverErrorTouchBarRudesheim
+    ScrolledPopover                  ScrolledPopoverErrorTouchBarRudesheim
 ```
+
+The errors are under `Rudesheim TouchBar Error`; a handler of `Rudesheim TouchBar Error Abstract` catches all of
+them.
 
 `Rudesheim TouchBar` resolves to `TouchBarRudesheim`, following the same `<role><parent>` naming convention as
 `Rudesheim ObjectiveC` (see [Objective-C-Rudesheim-Pharo](https://github.com/devid-rudesheim/Objective-C-Rudesheim-Pharo)).
@@ -129,7 +133,7 @@ Rudesheim TouchBar                   TouchBarRudesheim
 
 - Presenters other than buttons and sliders (label, stepper, picker, scrubber, color picker); other
   presenters fall back to the Spec2 stub adapters and show nothing.
-- Vertical box layouts (`UnsupportedLayoutError`), nested boxes, `constraints isExpand`.
+- Vertical box layouts (`Rudesheim TouchBar Error UnsupportedLayout`), nested boxes, `constraints isExpand`.
 - Switching the Touch Bar per window.
 - Presenters made for the Touch Bar only, other than `Presenter Popover`, for parts that have no counterpart in Spec2.
 
@@ -151,8 +155,7 @@ The baseline loads these repositories:
 
 ## Development
 
-Load the `tests` group to run the unit tests. The tests that need the Objective-C runtime are skipped on
-platforms other than macOS.
+Load the `tests` group to run the unit tests.
 
 ```smalltalk
 Metacello new

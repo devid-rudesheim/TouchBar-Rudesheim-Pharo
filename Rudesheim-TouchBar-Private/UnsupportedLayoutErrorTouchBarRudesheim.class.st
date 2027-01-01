@@ -3,7 +3,7 @@ Signalled when a Spec2 layout is used that the Touch Bar cannot show. The Touch 
 "
 Class {
 	#name : 'UnsupportedLayoutErrorTouchBarRudesheim',
-	#superclass : 'ErrorTouchBarRudesheim',
+	#superclass : 'AbstractErrorTouchBarRudesheim',
 	#category : 'Rudesheim-TouchBar-Private-Error',
 	#package : 'Rudesheim-TouchBar-Private',
 	#tag : 'Error'

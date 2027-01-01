@@ -172,7 +172,7 @@ ScrollableAdapterTouchBarRudesheimTest >> testPopoverCannotBeScrolled [
 						)
 				).
 		]
-		raise:	Rudesheim TouchBar ScrolledPopoverError.
+		raise:	Rudesheim TouchBar Error ScrolledPopover.
 ]
 
 { #category : 'tests' }

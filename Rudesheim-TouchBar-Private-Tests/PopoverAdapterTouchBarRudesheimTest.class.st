@@ -288,5 +288,5 @@ PopoverAdapterTouchBarRudesheimTest >> testPopoverInsideAPopoverIsRejected [
 			presenter
 				buildWithLayout:	presenter defaultLayout.
 		]
-		raise:	Rudesheim TouchBar NestedPopoverError.
+		raise:	Rudesheim TouchBar Error NestedPopover.
 ]
