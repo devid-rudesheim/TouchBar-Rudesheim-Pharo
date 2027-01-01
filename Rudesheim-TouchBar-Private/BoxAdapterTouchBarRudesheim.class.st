@@ -17,6 +17,12 @@ BoxAdapterTouchBarRudesheim class >> adaptingName [
 	^ #BoxAdapter.
 ]
 
+{ #category : 'accessing' }
+BoxAdapterTouchBarRudesheim >> adapter [
+	"Spec2 asks every adapter for its adapter and accepts nil from a layout."
+	^ nil.
+]
+
 { #category : 'layout' }
 BoxAdapterTouchBarRudesheim >> add: aPresenterSpPresenter
 constraints: aConstraintsObject [
@@ -37,13 +43,7 @@ constraints: aConstraintsObject [
 	^ child.
 ]
 
-{ #category : 'accessing' }
-BoxAdapterTouchBarRudesheim >> adapter [
-	"Spec2 asks every adapter for its adapter and accepts nil from a layout."
-	^ nil.
-]
-
-{ #category : 'building' }
+{ #category : 'factory' }
 BoxAdapterTouchBarRudesheim >> buildWidget [
 	^ Rudesheim TouchBar ContainerWidget new.
 ]
@@ -63,13 +63,6 @@ BoxAdapterTouchBarRudesheim >> children [
 	^ self widget children.
 ]
 
-{ #category : 'building' }
-BoxAdapterTouchBarRudesheim >> scrolledWidgetTouchBarRudesheimOwnedBy: aPresenterSpPresenter
-selector: aSelectorSymbol [
-	"A box layout scrolled directly, without a presenter of its own."
-	^ self widget.
-]
-
 { #category : 'testing' }
 BoxAdapterTouchBarRudesheim >> isSpLayout [
 	^ true.
@@ -80,7 +73,7 @@ BoxAdapterTouchBarRudesheim >> layout [
 	^ layout.
 ]
 
-{ #category : 'layout' }
+{ #category : 'protocol' }
 BoxAdapterTouchBarRudesheim >> layout: aLayoutSpBoxLayout [
 	aLayoutSpBoxLayout isVertical
 		ifTrue:
@@ -89,4 +82,11 @@ BoxAdapterTouchBarRudesheim >> layout: aLayoutSpBoxLayout [
 		].
 
 	layout := aLayoutSpBoxLayout.
+]
+
+{ #category : 'building' }
+BoxAdapterTouchBarRudesheim >> scrolledWidgetTouchBarRudesheimOwnedBy: aPresenterSpPresenter
+selector: aSelectorSymbol [
+	"A box layout scrolled directly, without a presenter of its own."
+	^ self widget.
 ]

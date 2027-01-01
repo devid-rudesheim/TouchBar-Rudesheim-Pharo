@@ -1,9 +1,19 @@
 Class {
 	#name : 'TouchBarRudesheimTest',
 	#superclass : 'TestCase',
-	#category : 'Rudesheim-TouchBar-Private-Tests',
-	#package : 'Rudesheim-TouchBar-Private-Tests'
+	#category : 'Rudesheim-TouchBar-Private-Tests-Namespace',
+	#package : 'Rudesheim-TouchBar-Private-Tests',
+	#tag : 'Namespace'
 }
+
+{ #category : 'tests' }
+TouchBarRudesheimTest >> testDemoMembers [
+	self
+		assert:	Rudesheim TouchBar Presenter Demo
+		equals:	DemoPresenterTouchBarRudesheim;
+		assert:	Rudesheim TouchBar Presenter Popover Demo
+		equals:	DemoPopoverPresenterTouchBarRudesheim.
+]
 
 { #category : 'tests' }
 TouchBarRudesheimTest >> testMembers [
@@ -59,13 +69,4 @@ TouchBarRudesheimTest >> testMembers [
 		assert:	root Widget
 		equals:	WidgetTouchBarRudesheim;
 		yourself.
-]
-
-{ #category : 'tests' }
-TouchBarRudesheimTest >> testDemoMembers [
-	self
-		assert:	Rudesheim TouchBar Presenter Demo
-		equals:	DemoPresenterTouchBarRudesheim;
-		assert:	Rudesheim TouchBar Presenter Popover Demo
-		equals:	DemoPopoverPresenterTouchBarRudesheim.
 ]

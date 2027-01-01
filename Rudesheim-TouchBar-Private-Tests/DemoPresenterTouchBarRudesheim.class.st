@@ -10,8 +10,9 @@ Class {
 		'actionCount',
 		'sliderValue'
 	],
-	#category : 'Rudesheim-TouchBar-Private-Tests',
-	#package : 'Rudesheim-TouchBar-Private-Tests'
+	#category : 'Rudesheim-TouchBar-Private-Tests-Demo',
+	#package : 'Rudesheim-TouchBar-Private-Tests',
+	#tag : 'Demo'
 }
 
 { #category : 'accessing' }

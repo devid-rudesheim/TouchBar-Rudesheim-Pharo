@@ -32,7 +32,7 @@ PresenterTouchBarRudesheim >> installedWidget: aWidgetContainerWidgetTouchBarRud
 	installedWidget := aWidgetContainerWidgetTouchBarRudesheim.
 ]
 
-{ #category : 'opening' }
+{ #category : 'showing' }
 PresenterTouchBarRudesheim >> open [
 	self
 		installedWidget:

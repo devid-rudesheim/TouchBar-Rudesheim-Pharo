@@ -1,8 +1,9 @@
 Class {
 	#name : 'BackendTouchBarRudesheimTest',
 	#superclass : 'TestCase',
-	#category : 'Rudesheim-TouchBar-Private-Tests',
-	#package : 'Rudesheim-TouchBar-Private-Tests'
+	#category : 'Rudesheim-TouchBar-Private-Tests-Backend',
+	#package : 'Rudesheim-TouchBar-Private-Tests',
+	#tag : 'Backend'
 }
 
 { #category : 'tests' }

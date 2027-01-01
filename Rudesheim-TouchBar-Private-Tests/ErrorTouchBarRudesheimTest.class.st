@@ -1,8 +1,9 @@
 Class {
 	#name : 'ErrorTouchBarRudesheimTest',
 	#superclass : 'TestCase',
-	#category : 'Rudesheim-TouchBar-Private-Tests',
-	#package : 'Rudesheim-TouchBar-Private-Tests'
+	#category : 'Rudesheim-TouchBar-Private-Tests-Error',
+	#package : 'Rudesheim-TouchBar-Private-Tests',
+	#tag : 'Error'
 }
 
 { #category : 'tests' }

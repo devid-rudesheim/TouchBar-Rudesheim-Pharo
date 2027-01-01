@@ -28,7 +28,7 @@ ActionTargetTouchBarRudesheim class >> defaultUniqueInstance [
 	^ self new.
 ]
 
-{ #category : 'initialization' }
+{ #category : 'class initialization' }
 ActionTargetTouchBarRudesheim class >> initialize [
 	SessionManager default
 		registerSystemClassNamed:	self name.

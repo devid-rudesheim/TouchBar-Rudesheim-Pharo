@@ -14,7 +14,7 @@ ButtonAdapterTouchBarRudesheim class >> adaptingName [
 	^ #ButtonAdapter.
 ]
 
-{ #category : 'building' }
+{ #category : 'factory' }
 ButtonAdapterTouchBarRudesheim >> buildWidget [
 	|
 		identifier
